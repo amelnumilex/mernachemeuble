@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nos Réalisations — Mernache Meubles • Béjaïa</title>
+  <meta name="description" content="Découvrez notre portfolio de meubles sur-mesure à Béjaïa : salons, cuisines, dressings, chambres et aménagements intérieurs personnalisés." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rel.css">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Arrière-plan bois animé -->
+  <div id="wood-background" aria-hidden="true">
+    <div class="wood-base"></div>
+    <div class="tree-rings-container">
+      <!-- Les cernes seront générés par JavaScript -->
+    </div>
+    <!-- Particules flottantes -->
+    <div class="floating-particle" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="floating-particle" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="floating-particle" style="left: 30%; animation-delay: 4s;"></div>
+    <div class="floating-particle" style="left: 40%; animation-delay: 1s;"></div>
+    <div class="floating-particle" style="left: 50%; animation-delay: 3s;"></div>
+    <div class="floating-particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="floating-particle" style="left: 70%; animation-delay: 2.5s;"></div>
+    <div class="floating-particle" style="left: 80%; animation-delay: 1.5s;"></div>
+    <div class="floating-particle" style="left: 90%; animation-delay: 3.5s;"></div>
+  </div>
+
+  <!-- Header -->
+  <header id="siteHeader">
+    <div class="container nav">
+      <div class="brand">
+        <a href="index.html" class="logo-box" aria-hidden="true">
+            <img src="mer.jpg" alt="MERNACHE MEUBLES - Ébénisterie à Béjaïa" class="logo-img">
+        </a>
+        <div class="brand-text">
+          <div class="title">MERNACHE MEUBLES</div>
+          <div class="sub">Béjaïa — Portfolio de réalisations</div>
+        </div>
+      </div>
+
+      <nav aria-label="Navigation principale">
+        <ul id="mainNav">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link active" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav-link" href="index.html#presentation">À propos</a></li>
+          <li><a class="nav-link" href="index.html#services">Services</a></li>
+          <li><a class="nav-link" href="histo.html">Historique</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cta" href="index.html#contact">Demander un devis</a>
+        <button class="hamburger" id="hamb" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="realisations-hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge animate-pop">Portfolio</div>
+        <h1 class="hero-title animate-slide-up">
+          Nos <span class="highlight-animated">Réalisations</span> en Meubles Sur-Mesure
+        </h1>
+        <p class="hero-subtitle animate-slide-up delay-1">
+          Découvrez notre savoir-faire à travers des projets uniques réalisés pour nos clients à Béjaïa et dans toute la région.
+          Chaque pièce est conçue avec passion et précision.
+        </p>
+        <div class="hero-stats animate-fade-in delay-2">
+          <div class="stat-item">
+            <div class="stat-number" data-count="500">0</div>
+            <div class="stat-label">Projets réalisés</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="15">0</div>
+            <div class="stat-label">Années d'expérience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="98">0</div>
+            <div class="stat-label">% Clients satisfaits</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Éléments décoratifs animés -->
+    <div class="hero-decoration">
+      <div class="deco-shape shape-1 animate-float"></div>
+      <div class="deco-shape shape-2 animate-float delay-2"></div>
+      <div class="deco-shape shape-3 animate-float delay-4"></div>
+    </div>
+  </section>
+
+  <!-- Filtres de catégories -->
+  <section class="filters-section">
+    <div class="container">
+      <div class="filters-container animate-slide-up delay-2">
+        <div class="filter-title">Filtrer par catégorie :</div>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fas fa-th-large"></i> Toutes
+          </button>
+          <button class="filter-btn" data-filter="salon">
+            <i class="fas fa-couch"></i> Salons
+          </button>
+          <button class="filter-btn" data-filter="cuisine">
+            <i class="fas fa-utensils"></i> Cuisines
+          </button>
+          <button class="filter-btn" data-filter="chambre">
+            <i class="fas fa-bed"></i> Chambres
+          </button>
+          <button class="filter-btn" data-filter="dressing">
+            <i class="fas fa-tshirt"></i> Dressings
+          </button>
+          <button class="filter-btn" data-filter="bureau">
+            <i class="fas fa-desktop"></i> Bureaux
+          </button>
+          <button class="filter-btn" data-filter="enfant">
+            <i class="fas fa-child"></i> Enfants
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grille de réalisations -->
+    <!-- Grille de réalisations -->
+  <main class="realisations-grid-section">
+    <div class="container">
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Projets chargés dynamiquement -->
+      </div>
+
+      <!-- Zone admin cachée (uniquement pour le gérant) -->
+      <div id="adminZone" class="admin-zone" style="display: none;">
+        <!-- Bouton charger plus -->
+        <div class="load-more-container animate-fade-in delay-3">
+          <button id="loadMoreBtn" class="load-more-btn">
+            <i class="fas fa-plus-circle"></i> Charger plus de projets
+          </button>
+        </div>
+        
+        <!-- Accès admin simple -->
+        <div class="admin-access-panel">
+          <p class="small muted"><i class="fas fa-shield-alt"></i> Zone administrateur activée</p>
+          <button id="logoutAdmin" class="btn-small">Déconnexion admin</button>
+        </div>
+      </div>
+
+      <!-- Lien d'accès admin discret -->
+      <div class="admin-access-link" id="adminAccessLink">
+        <a href="#" id="showAdminAccess">
+          <i class="fas fa-user-cog"></i>
+          <span>Accès administrateur</span>
+        </a>
+      </div>
+    </div>
+  </main>
+  <!-- Grille de réalisations -->
+
+        <!-- Bouton charger plus -->
+
+  <!-- Section Processus de réalisation -->
+  <section class="process-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-badge animate-pop">Notre Méthode</div>
+        <h2 class="animate-slide-up">Comment nous réalisons vos projets</h2>
+        <p class="lead muted animate-slide-up delay-1">De l'idée à l'installation, chaque étape est soigneusement planifiée et exécutée</p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="timeline-item animate-slide-right">
+          <div class="timeline-number">01</div>
+          <div class="timeline-content">
+            <h3>Consultation & Conception</h3>
+            <p>Rencontre avec le client, prise de mesures et création de plans 2D/3D pour visualiser le projet.</p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-pencil-ruler"></i>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-slide-left">
+          <div class="timeline-number">02</div>
+          <div class="timeline-content">
+            <h3>Fabrication en atelier</h3>
+            <p>Découpe précise, assemblage et finitions soignées dans notre atelier équipé à Béjaïa.</p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-hammer"></i>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-slide-right">
+          <div class="timeline-number">03</div>
+          <div class="timeline-content">
+            <h3>Contrôle qualité</h3>
+            <p>Vérification rigoureuse de chaque pièce avant l'emballage pour garantir une qualité irréprochable.</p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-check-circle"></i>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-slide-left">
+          <div class="timeline-number">04</div>
+          <div class="timeline-content">
+            <h3>Livraison & Installation</h3>
+            <p>Transport sécurisé et installation professionnelle par notre équipe technique.</p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content animate-scale-in">
+        <div class="cta-text">
+          <h2>Inspiré par nos réalisations ?</h2>
+          <p>Discutons de votre projet et créons ensemble le meuble de vos rêves.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="index.html#contact" class="cta cta-primary">
+            <i class="fas fa-calendar-check"></i> Demander un devis
+          </a>
+          <a href="tel:+213770340102" class="cta cta-secondary">
+            <i class="fas fa-phone"></i> Nous appeler
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <div class="logo-box footer-logo">
+              <div>MM</div>
+            </div>
+            <div>
+              <div class="footer-title">MERNACHE MEUBLES</div>
+              <div class="small footer-subtitle">Réalisations sur-mesure à Béjaïa</div>
+            </div>
+          </div>
+          <p class="footer-description">Spécialistes en fabrication de meubles sur-mesure depuis plus de 15 ans. Chaque projet est une création unique adaptée à vos besoins.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/213770340102" aria-label="WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="small">Accueil</a></li>
+            <li><a href="realisations.html" class="small">Réalisations</a></li>
+            <li><a href="index.html#presentation" class="small">À propos</a></li>
+            <li><a href="index.html#services" class="small">Services</a></li>
+            <li><a href="index.html#process" class="small">Processus</a></li>
+            <li><a href="index.html#contact" class="small">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Catégories</h4>
+          <ul class="footer-services">
+            <li class="small">Salons sur-mesure</li>
+            <li class="small">Cuisines intégrées</li>
+            <li class="small">Dressings & rangements</li>
+            <li class="small">Chambres complètes</li>
+            <li class="small">Bureaux ergonomiques</li>
+            <li class="small">Chambres d'enfants</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="small">Rue Krim Belkacem, Béjaïa, Algérie</div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div class="small">
+                <a href="tel:+21334170822">034 17 08 22</a><br>
+                <a href="tel:+213770340102">077 03 40 102</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-user"></i>
+              <div class="small"><strong>Gérant :</strong> Fayçal Mernache</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">© <span id="currentYear"></span> Mernache Meubles — Tous droits réservés.</div>
+        <div class="footer-links-bottom">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Conditions générales</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal pour les projets -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button id="closeModal" aria-label="Fermer">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <a href="admin.html" id="adminAccessLink" class="admin-access-floating-btn">
+    <i class="fas fa-user-shield"></i>
+    <span>Admin</span>
+</a>
+
+  <script src="rel.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

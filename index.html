@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mernache Meubles — Fabrication & Vente de Meubles à Béjaïa</title>
+  <meta name="description" content="Mernache Meubles — Fabrication & vente de meubles sur-mesure • Béjaïa, Algérie. Atelier MDF & bois massif — Conception 3D, livraison et montage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Arrière-plan bois animé -->
+  <div id="wood-background" aria-hidden="true">
+    <div class="wood-base"></div>
+    <div class="tree-rings-container">
+      <!-- Les cernes seront générés par JavaScript -->
+    </div>
+    <!-- Particules flottantes pour l'animation -->
+    <div class="floating-particle" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="floating-particle" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="floating-particle" style="left: 30%; animation-delay: 4s;"></div>
+    <div class="floating-particle" style="left: 40%; animation-delay: 1s;"></div>
+    <div class="floating-particle" style="left: 50%; animation-delay: 3s;"></div>
+    <div class="floating-particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="floating-particle" style="left: 70%; animation-delay: 2.5s;"></div>
+    <div class="floating-particle" style="left: 80%; animation-delay: 1.5s;"></div>
+    <div class="floating-particle" style="left: 90%; animation-delay: 3.5s;"></div>
+  </div>
+
+  <header id="siteHeader">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo-box" aria-hidden="true">
+        <img id="brandLogo" src="mer.jpg" alt="Logo Mernache Meubles" 
+             onerror="this.style.display='none';document.getElementById('logoFallback').style.display='flex'">
+        <div id="logoFallback" style="display:none">MM</div>
+      </div>
+      <div class="brand-text">
+        <div class="title">MERNACHE MEUBLES</div>
+        <div class="sub">Béjaïa — Fabrication & Vente de meubles</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul id="mainNav">
+        <li><a class="nav-link" href="#accueil">Accueil</a></li>
+        <li><a class="nav-link" href="realisation.html">Réalisations</a></li>
+        <li><a class="nav-link" href="#presentation">À propos </a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="histo.html">Historique</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="cta" href="#contact">Demander un devis</a>
+      <button class="hamburger" id="hamb" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main class="container" id="accueil">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div>
+        <div id="heroText">
+          <h1 id="heroTitle">Fabrication & vente de  <span class="highlight">meubles</span> à Béjaïa</h1>
+          <p>Expert en fabrication de meubles sur-mesure à Béjaïa, notre entreprise excelle dans la création de mobilier (salon, chambre, cuisine), literie et solutions de rangement optimisées. Nous accompagnons chaque projet de la conception 2D/3D jusqu'à l'installation finale, garantissant des finitions d'excellence et un service clé en main.</p>
+          <div class="buttons">
+            <a class="cta secondary" href="realisation.html">Voir la galerie</a>
+          </div>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon"></div>
+            <strong>Conception 3D</strong>
+            <div class="small">Visualisation photoréaliste pour valider le projet avant fabrication.</div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"></div>
+            <strong>Production</strong>
+            <div class="small">Entreprise équipé pour MDF & bois massif — production locale à Béjaïa.</div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"></div>
+            <strong>Livraison & Montage</strong>
+            <div class="small">Pose soignée par notre équipe et suivi après-vente.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="mockup" aria-hidden="true">
+        <div class="badge"> • Béjaïa</div>
+        <img src="mm.jpeg" alt="Atelier Mernache Meubles - Espace de fabrication et présentation">
+      </aside>
+    </section>
+
+    <!-- Insérez cette section après la section "Qui sommes-nous" et avant "Services" -->
+
+<!-- Section Atelier - Design Animé -->
+<section class="atelier-section" id="atelier">
+  <div class="section-head">
+    <div class="section-badge">Notre univers</div>
+    <h2>Visite de notre atelier</h2>
+    <p class="lead muted">Découvrez l'environnement où naissent vos meubles </p>
+  </div>
+  
+  <div class="atelier-container">
+    <!-- Image principale avec effet de parallaxe -->
+    <div class="atelier-image-container">
+      <div class="mockup" data-reveal-delay="100">
+        <img src="my.jpeg" alt="Atelier Mernache Meubles - Espace de fabrication et équipements" class="atelier-main-image" loading="lazy">
+        <!-- Overlay avec effet de flou progressif -->
+        <div class="atelier-overlay"></div>
+      </div>
+      
+      <!-- Éléments flottants design -->
+      
+    
+    <!-- Grille d'informations -->
+    <div class="atelier-info-grid">
+      <div class="atelier-info-card reveal" data-reveal-delay="200">
+        <div class="info-icon">🏭</div>
+        <h3>Atelier équipé</h3>
+        <p>Machines modernes pour la découpe, l'usinage et l'assemblage de précision</p>
+      </div>
+      
+      <div class="atelier-info-card reveal" data-reveal-delay="300">
+        <div class="info-icon">👨‍🔧</div>
+        <h3>Équipe experte</h3>
+        <p>Artisans qualifiés avec plus de 15 ans d'expérience en fabrication de meubles</p>
+      </div>
+      
+      <div class="atelier-info-card reveal" data-reveal-delay="400">
+        <div class="info-icon">🌿</div>
+        <h3>Environnement contrôlé</h3>
+        <p>Zone de finition climatisée pour des résultats parfaits et durables</p>
+      </div>
+      
+      <div class="atelier-info-card reveal" data-reveal-delay="500">
+        <div class="info-icon">✅</div>
+        <h3>Contrôle qualité</h3>
+        <p>Vérification rigoureuse à chaque étape de fabrication</p>
+      </div>
+    </div>
+    
+    <!-- CTA pour visite virtuelle -->
+    <div class="atelier-cta reveal" data-reveal-delay="600">
+      <p>Venez découvrir nos infrastructures et notre expertise.</p>
+      <a href="#contact" class="cta">Vivre l’expérience</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Qui sommes-nous - Section améliorée -->
+    <section class="presentation-section" id="presentation">
+      <div class="section-head">
+        <div class="section-badge">À propos de nous</div>
+        <h2>Qui sommes-nous ?</h2>
+      </div>
+      
+      <div class="presentation">
+        <div class="pres-text">
+          <p>Mernache Meubles est une entreprise locale basée à Béjaïa spécialisée dans la fabrication et la vente de mobilier sur-mesure (salons, chambres, cuisines), ainsi que la literie. Nous combinons savoir-faire artisanal et outils de conception (plans 2D/3D) pour offrir des finitions de qualité et un service complet : étude, fabrication, livraison et installation.</p>
+          <ul class="presentation-list">
+            <li><strong>Gérant :</strong> Fayçal Mernache</li>
+            <li><strong>Effectif :</strong> ≈ 20 employés (atelier & équipe technique)</li>
+            <li><strong>Expertise :</strong> Atelier équipé pour MDF & bois massif — vernissage, laquage, teinture</li>
+            <li><strong>Clientèle :</strong> Particuliers et professionnels (meubles, cuisines intégrées, dressings)</li>
+            <li><strong>Zone d'intervention :</strong> Béjaïa et toute la région</li>
+          </ul>
+          <div class="presentation-stats">
+            <div class="stat">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Ans d'expérience</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Projets réalisés</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">98%</div>
+              <div class="stat-label">Clients satisfaits</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="pres-img-container reveal" data-reveal-delay="200">
+          <img class="pres-img" src="mer.jpeg" alt="Façade et showroom Mernache Meubles — Béjaïa" loading="lazy">
+          <div class="pres-img-overlay">
+            <div class="overlay-content">
+              <h3>Notre entreprise</h3>
+              <p>Showroom et atelier à Béjaïa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services" aria-labelledby="servicesTitle">
+      <div>
+        <h2 id="servicesTitle">Nos services</h2>
+        <p class="muted">Nous accompagnons votre projet de A à Z : étude, conception, fabrication, finitions et pose.</p>
+        <div class="services-grid">
+          <div class="panel service-panel">
+            <div class="service-icon">📐</div>
+            <strong>Étude & Conception 2D/3D</strong>
+            <div class="small">Plans détaillés et rendu 3D photoréaliste pour validation avant fabrication.</div>
+          </div>
+          <div class="panel service-panel">
+            <div class="service-icon">🔨</div>
+            <strong>Fabrication</strong>
+            <div class="small">Atelier équipé pour MDF & bois massif, placages et assemblages traditionnels.</div>
+          </div>
+          <div class="panel service-panel">
+            <div class="service-icon">✨</div>
+            <strong>Finitions & Garantie</strong>
+            <div class="small">Vernis, laque, teinte et contrôle qualité rigoureux avant livraison.</div>
+          </div>
+          <div class="panel service-panel">
+            <div class="service-icon">🏠</div>
+            <strong>Livraison & Montage</strong>
+            <div class="small">Installation soignée par nos techniciens ; suivi après-vente inclus.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel contact-panel quick-contact">
+        <h4>Demande rapide</h4>
+        <p class="small">Vous pouvez appeler ou envoyer un message WhatsApp au numéro ci-dessous pour un devis express.</p>
+        <div class="contact-cta">
+          <a class="cta whatsapp-btn" href="https://wa.me/213770340102" target="_blank">
+            <span class="whatsapp-icon"></span>
+            WhatsApp : 077 03 40 102
+          </a>
+          <a class="cta secondary phone-btn" href="tel:+213770340102">
+            <span class="phone-icon"></span>
+            Appeler maintenant
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section-slab" id="process" aria-labelledby="procTitle">
+      <div class="section-head">
+        <div class="section-badge">Notre méthode</div>
+        <h2 id="procTitle">Notre processus</h2>
+        <p class="lead muted">Consultation → Conception → Fabrication → Pose → Suivi. Chaque étape est validée avec le client pour garantir satisfaction et qualité.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-step reveal" data-reveal-delay="50" aria-labelledby="step1Title">
+          <div class="step-badge" aria-hidden="true">1</div>
+          <h3 id="step1Title" class="step-title">Consultation</h3>
+          <p class="step-desc">Échange sur vos besoins, prise de mesures et définition du cahier des charges. Conseils matériaux et ergonomie.</p>
+        </article>
+
+        <article class="process-step reveal" data-reveal-delay="180" aria-labelledby="step2Title">
+          <div class="step-badge" aria-hidden="true">2</div>
+          <h3 id="step2Title" class="step-title">Conception</h3>
+          <p class="step-desc">Plans 2D/3D & rendu photoréaliste — ajustements jusqu'à validation totale du design.</p>
+        </article>
+
+        <article class="process-step reveal" data-reveal-delay="320" aria-labelledby="step3Title">
+          <div class="step-badge" aria-hidden="true">3</div>
+          <h3 id="step3Title" class="step-title">Réalisation & Pose</h3>
+          <p class="step-desc">Fabrication en atelier, finitions soignées puis installation par nos techniciens certifiés.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-slab" aria-labelledby="testiTitle">
+      <div class="section-head">
+        <div class="section-badge">Avis clients</div>
+        <h2 id="testiTitle">Ils nous font confiance</h2>
+        <p class="lead muted">Commentaires réels issus de projets locaux — qualité, respect des délais et service après-vente.</p>
+      </div>
+
+      <div class="testi-grid">
+        <figure class="testi-card reveal" data-reveal-delay="80">
+          <blockquote class="testi-text">« Un travail d'une qualité exceptionnelle — notre cuisine sur-mesure est parfaitement adaptée à nos besoins. L'équipe a été très professionnelle du début à la fin. »</blockquote>
+          <figcaption class="testi-author">
+            <div class="avatar" aria-hidden="true">FK</div>
+            <div class="author-info">
+              <strong>Farid K.</strong>
+              <div class="meta">Béjaïa Centre</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testi-card reveal" data-reveal-delay="200">
+          <blockquote class="testi-text">« Professionnalisme et créativité — le dressing réalisé a optimisé chaque centimètre de notre chambre. Finitions impeccables et respect des délais. »</blockquote>
+          <figcaption class="testi-author">
+            <div class="avatar" aria-hidden="true">NS</div>
+            <div class="author-info">
+              <strong>Nadia S.</strong>
+              <div class="meta">Sidi Aïch</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testi-card reveal" data-reveal-delay="320">
+          <blockquote class="testi-text">« De la conception à l'installation, une équipe sérieuse qui respecte les délais et le budget. Je recommande vivement pour tout projet d'aménagement. »</blockquote>
+          <figcaption class="testi-author">
+            <div class="avatar" aria-hidden="true">MA</div>
+            <div class="author-info">
+              <strong>Mohamed A.</strong>
+              <div class="meta">El Kseur</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+   <!-- Contact -->
+<section id="contact" class="contact-section" aria-labelledby="contactTitle">
+  <div class="section-head">
+    <div class="section-badge">Contactez-nous</div>
+    <h2 id="contactTitle">Demandez un devis personnalisé</h2>
+    <p class="lead muted">Discutons de votre projet et obtenez un devis gratuit sous 48h</p>
+  </div>
+
+  <div class="services contact-layout" role="region" aria-label="Formulaire et informations de contact">
+    <!-- Formulaire -->
+    <div class="panel contact-form-panel" role="form" aria-labelledby="formTitle">
+      <h3 id="formTitle">Formulaire de contact</h3>
+      <p class="small">Remplissez ce formulaire — nous revenons vers vous rapidement (ou appelez/WhatsApp directement).</p>
+
+      <form id="contactForm" action="/api/contact" method="post" novalidate aria-describedby="formStatus" data-ajax="true">
+        <!-- Nom -->
+        <div class="form-group">
+          <label for="nom" class="visually-hidden">Votre nom complet</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom complet" required />
+        </div>
+
+        <!-- Téléphone -->
+        <div class="form-group">
+          <label for="telephone" class="visually-hidden">Téléphone</label>
+          <input id="telephone" name="telephone" type="tel" inputmode="tel" pattern="^0[0-9]{8,9}$"
+                 placeholder="Téléphone (ex: 077xxxxxxxx)" autocomplete="tel" required />
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email" class="visually-hidden">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="E-mail (optionnel)" />
+        </div>
+
+        <!-- Type de projet -->
+       
+
+        <!-- Message -->
+        <div class="form-group">
+          <label for="message" class="visually-hidden">Message</label>
+          <textarea id="message" name="message" rows="5"
+                    placeholder="Décrivez votre projet (dimensions, pièces, budget, préférences...)" required></textarea>
+        </div>
+
+        <!-- Honeypot anti-spam (invisible to users) -->
+        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+          <label for="fax">Fax</label>
+          <input id="fax" name="fax" type="text" autocomplete="off" tabindex="-1" />
+        </div>
+
+        <!-- Feedback / status -->
+        <div id="formStatus" class="small" role="status" aria-live="polite"></div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn-primary" aria-label="Envoyer ma demande">Envoyer ma demande</button>
+      </form>
+    </div>
+
+    <!-- Info & carte -->
+    <aside class="panel contact-info-panel" aria-labelledby="infoTitle">
+      <h3 id="infoTitle">Localisation & contact</h3>
+
+      <div class="location-map" role="group" aria-label="Carte et localisation Mernache Meubles" tabindex="0" data-map-zoom-trigger>
+        <!-- animated pin (SVG) -->
+        <div class="map-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#ffffff" opacity="0.95"/>
+            <circle cx="12" cy="9" r="2.6" fill="var(--brand-teal-light)"/>
+          </svg>
+        </div>
+
+        <div class="map-content" aria-hidden="false">
+          <div class="map-title">Béjaïa, Algérie</div>
+          <div class="map-sub">Rue Krim Belkacem</div>
+        </div>
+
+        <!-- decorative animated grid pattern (css hook) -->
+        <div class="grid-pattern" aria-hidden="true"></div>
+
+        <!-- accessible control to enlarge map (JS hook) -->
+        <button type="button" class="map-zoom" aria-controls="mapModal" aria-haspopup="dialog" data-open-map>
+          Agrandir la carte
+        </button>
+      </div>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true"></div>
+          <div>
+            <strong>Adresse :</strong><br>
+            Rue Krim Belkacem, Béjaïa
+          </div>
+        </div>
+
+        
+
+       
+      </div>
+    </aside>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <div class="logo-box footer-logo">
+              <div>MM</div>
+            </div>
+            <div>
+              <div class="footer-title">MERNACHE MEUBLES</div>
+              <div class="small footer-subtitle">Depuis 2008 à Béjaïa</div>
+            </div>
+          </div>
+          <p class="footer-description">16 ans d'expertise en fabrication de meubles sur-mesure. 
+            Une histoire de passion, de savoir-faire et d'engagement envers chaque client.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/213770340102" aria-label="WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="small">Accueil</a></li>
+            <li><a href="realisations.html" class="small">Réalisations</a></li>
+            <li><a href="historique.html" class="small">Notre histoire</a></li>
+            <li><a href="index.html#services" class="small">Services</a></li>
+            <li><a href="index.html#process" class="small">Processus</a></li>
+            <li><a href="index.html#contact" class="small">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chiffres Clés</h4>
+          <ul class="footer-stats">
+            <li class="small">• Fondé en 2008</li>
+            <li class="small">• 16 ans d'expérience</li>
+            <li class="small">• 20+ artisans experts</li>
+            <li class="small">• 1500m² d'atelier</li>
+            <li class="small">• 500+ projets réalisés</li>
+            <li class="small">• 98% de satisfaction</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="small">Rue Krim Belkacem, Béjaïa, Algérie</div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div class="small">
+                <a href="tel:+21334170822">034 17 08 22</a><br>
+                <a href="tel:+213770340102">077 03 40 102</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-user"></i>
+              <div class="small"><strong>Gérant :</strong> Fayçal Mernache</div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div class="small"><strong>Horaires :</strong> Lun-Sam 8h-18h</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">© <span id="currentYear"></span> Mernache Meubles — 16 ans de savoir-faire.</div>
+        <div class="footer-links-bottom">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Conditions générales</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Modal & Toast -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button id="closeModal" aria-label="Fermer">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+ 
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <a href="#top" class="back-to-top" aria-label="Retour en haut">
+  <i class="fas fa-chevron-up"></i>
+</a>
+
+  <script src="index.js"></script>
+
+  
+</body>
+</html>

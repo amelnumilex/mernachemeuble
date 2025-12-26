@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Notre Histoire — Mernache Meubles • Béjaïa</title>
+  <meta name="description" content="Découvrez l'histoire de Mernache Meubles : de ses débuts artisanaux à sa croissance en tant que référence de la fabrication de meubles sur-mesure à Béjaïa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="histo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Arrière-plan bois animé -->
+  <div id="wood-background" aria-hidden="true">
+    <div class="wood-base"></div>
+    <div class="tree-rings-container">
+      <!-- Les cernes seront générés par JavaScript -->
+    </div>
+    <!-- Particules flottantes -->
+    <div class="floating-particle" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="floating-particle" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="floating-particle" style="left: 30%; animation-delay: 4s;"></div>
+    <div class="floating-particle" style="left: 40%; animation-delay: 1s;"></div>
+    <div class="floating-particle" style="left: 50%; animation-delay: 3s;"></div>
+    <div class="floating-particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="floating-particle" style="left: 70%; animation-delay: 2.5s;"></div>
+    <div class="floating-particle" style="left: 80%; animation-delay: 1.5s;"></div>
+    <div class="floating-particle" style="left: 90%; animation-delay: 3.5s;"></div>
+  </div>
+
+  <!-- Header -->
+  <header id="siteHeader">
+    <div class="container nav">
+      <div class="brand">
+        <a href="index.html" class="logo-box" aria-hidden="true">
+          <img src="mer.jpg" alt="MERNACHE MEUBLES - Ébénisterie à Béjaïa" class="logo-img">
+        </a>
+        <div class="brand-text">
+          <div class="title">MERNACHE MEUBLES</div>
+          <div class="sub">Béjaïa — Notre histoire</div>
+        </div>
+      </div>
+
+      <nav aria-label="Navigation principale">
+        <ul id="mainNav">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="realisation.html">Réalisations</a></li>
+          <li><a class="nav-link active" href="historique.html">Histoire</a></li>
+          <li><a class="nav-link" href="index.html#services">Services</a></li>
+          <li><a class="nav-link" href="index.html#process">Processus</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cta" href="index.html#contact">Demander un devis</a>
+        <button class="hamburger" id="hamb" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="history-hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge animate-pop">Notre parcours</div>
+        <h1 class="hero-title animate-slide-up">
+          L'Histoire de <span class="highlight-animated">Mernache Meubles</span>
+        </h1>
+        <p class="hero-subtitle animate-slide-up delay-1">
+          Découvrez notre parcours unique, de l'atelier familial d'origine à la référence 
+          du meuble sur-mesure à Béjaïa. Une histoire de passion, de savoir-faire et d'engagement.
+        </p>
+        
+        <!-- Timeline rapide -->
+        <div class="quick-timeline animate-fade-in delay-2">
+          <div class="timeline-item">
+            <div class="timeline-year">1993</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">Débuts modestes</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2012</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">Premier atelier</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">Croissance</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">Aujourd'hui</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Éléments décoratifs animés -->
+    <div class="hero-decoration">
+      <div class="deco-shape shape-1 animate-float"></div>
+      <div class="deco-shape shape-2 animate-float delay-2"></div>
+      <div class="deco-shape shape-3 animate-float delay-4"></div>
+    </div>
+  </section>
+
+  <!-- Section Histoire Principale -->
+  <main class="history-main">
+    <div class="container">
+      <!-- Chapitre 1: Les Débuts -->
+      <section class="history-chapter reveal" data-reveal-delay="100">
+        <div class="chapter-header">
+          <div class="chapter-number">01</div>
+          <h2 class="chapter-title">Les Débuts Artisanaux</h2>
+          <div class="chapter-subtitle">2008 - 2012 • L'Atelier Familial</div>
+        </div>
+        
+        <div class="chapter-content">
+          <div class="chapter-image">
+            <div class="image-frame">
+              <img src="mer.jpeg" 
+                   alt="Atelier artisanal traditionnel - Les débuts de Mernache Meubles" loading="lazy">
+              <div class="image-caption">Les débuts modestes dans un atelier familial</div>
+            </div>
+          </div>
+          
+          <div class="chapter-text">
+            <p class="lead">Tout a commencé avec une simple passion pour le bois et l'artisanat. Fayçal Mernache, 
+              jeune menuisier formé auprès des meilleurs artisans de la région, décide de créer son propre atelier 
+              en 2008 dans le garage familial à Béjaïa.</p>
+            
+            <p>Les premières années sont consacrées à l'apprentissage et à la perfection du métier. Chaque meuble 
+              est fabriqué avec une attention minutieuse aux détails, dans le respect des techniques traditionnelles 
+              de menuiserie algérienne.</p>
+            
+            <div class="highlight-box">
+              <div class="highlight-icon">⚒️</div>
+              <div class="highlight-content">
+                <h4>Notre Première Philosophie</h4>
+                <p>"Un meuble doit durer toute une vie, se transmettre de génération en génération."</p>
+              </div>
+            </div>
+            
+            <ul class="history-list">
+              <li><strong>2008 :</strong> Création de l'atelier familial avec 2 machines manuelles</li>
+              <li><strong>2009 :</strong> Premières commandes locales de meubles sur-mesure</li>
+              <li><strong>2011 :</strong> Acquisition des premières machines semi-automatiques</li>
+              <li><strong>2012 :</strong> Premiers employés recrutés pour répondre à la demande</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapitre 2: La Croissance -->
+      <section class="history-chapter reveal" data-reveal-delay="200">
+        <div class="chapter-header">
+          <div class="chapter-number">02</div>
+          <h2 class="chapter-title">L'Expansion et Modernisation</h2>
+          <div class="chapter-subtitle">2013 - 2018 • De l'artisanat à l'entreprise</div>
+        </div>
+        
+        <div class="chapter-content reverse">
+          <div class="chapter-text">
+            <p class="lead">Face à une demande croissante et grâce à la qualité exceptionnelle de nos réalisations, 
+              Mernache Meubles entre dans une phase d'expansion significative.</p>
+            
+            <p>En 2015, nous investissons dans des machines modernes de découpe numérique et d'usinage, 
+              tout en conservant les techniques artisanales pour les finitions. Cette fusion entre tradition 
+              et technologie devient notre signature.</p>
+            
+            <div class="milestone-grid">
+              <div class="milestone">
+                <div class="milestone-year">2014</div>
+                <h4>Premier Showroom</h4>
+                <p>Ouverture de notre premier espace d'exposition à Béjaïa Centre</p>
+              </div>
+              <div class="milestone">
+                <div class="milestone-year">2016</div>
+                <h4>Équipe de 10 artisans</h4>
+                <p>Formation d'une équipe complète d'artisans spécialisés</p>
+              </div>
+              <div class="milestone">
+                <div class="milestone-year">2017</div>
+                <h4>Service 3D</h4>
+                <p>Introduction de la conception 3D pour nos clients</p>
+              </div>
+              <div class="milestone">
+                <div class="milestone-year">2018</div>
+                <h4>Atelier agrandi</h4>
+                <p>Doublement de la surface de production</p>
+              </div>
+            </div>
+            
+            <p>Cette période marque notre transformation d'un atelier artisanal en une entreprise structurée, 
+              sans jamais perdre notre âme de fabricant local.</p>
+          </div>
+          
+          <div class="chapter-image">
+            <div class="image-frame">
+              <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=1200&auto=format&fit=crop" 
+                   alt="Atelier moderne équipé - Expansion de Mernache Meubles" loading="lazy">
+              <div class="image-caption">Modernisation de l'atelier avec équipements numériques</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapitre 3: La Reconnaissance -->
+      <section class="history-chapter reveal" data-reveal-delay="300">
+        <div class="chapter-header">
+          <div class="chapter-number">03</div>
+          <h2 class="chapter-title">Devenir une Référence Locale</h2>
+          <div class="chapter-subtitle">2019 - 2023 • Excellence & Innovation</div>
+        </div>
+        
+        <div class="chapter-content">
+          <div class="chapter-image">
+            <div class="image-frame">
+              <img src="mer.jpeg" 
+                   alt="Showroom Mernache Meubles - Reconnaissance locale" loading="lazy">
+              <div class="image-caption">Notre showroom actuel à Béjaïa</div>
+            </div>
+          </div>
+          
+          <div class="chapter-text">
+            <p class="lead">La réputation de Mernache Meubles dépasse les frontières de Béjaïa. 
+              Nous devenons la référence pour les meubles sur-mesure de qualité dans toute la région.</p>
+            
+            <p>Cette période est marquée par plusieurs réalisations majeures :</p>
+            
+            <div class="achievements">
+              <div class="achievement">
+                <div class="achievement-icon">🏆</div>
+                <div class="achievement-content">
+                  <h4>Référence Régionale</h4>
+                  <p>Reconnu comme le meilleur fabricant de meubles sur-mesure à Béjaïa</p>
+                </div>
+              </div>
+              
+              <div class="achievement">
+                <div class="achievement-icon">🤝</div>
+                <div class="achievement-content">
+                  <h4>Partenariats Prestigieux</h4>
+                  <p>Collaboration avec architectes et designers d'intérieur locaux</p>
+                </div>
+              </div>
+              
+              <div class="achievement">
+                <div class="achievement-icon">📈</div>
+                <div class="achievement-content">
+                  <h4>Croissance Continue</h4>
+                  <p>Plus de 500 projets réalisés pour particuliers et professionnels</p>
+                </div>
+              </div>
+            </div>
+            
+            <blockquote class="testimonial-quote">
+              <p>"Mernache Meubles a transformé notre vision en réalité. Leur expertise et leur 
+                professionnalisme sont exceptionnels."</p>
+              <cite>— Architecte d'intérieur, Béjaïa</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapitre 4: Aujourd'hui et Demain -->
+      <section class="history-chapter reveal" data-reveal-delay="400">
+        <div class="chapter-header">
+          <div class="chapter-number">04</div>
+          <h2 class="chapter-title">Mernache Meubles Aujourd'hui</h2>
+          <div class="chapter-subtitle">2024 • Notre Vision pour l'Avenir</div>
+        </div>
+        
+        <div class="chapter-content reverse">
+          <div class="chapter-text">
+            <p class="lead">Aujourd'hui, Mernache Meubles c'est :</p>
+            
+            <div class="today-stats">
+              <div class="stat-item">
+                <div class="stat-number">16</div>
+                <div class="stat-label">Ans d'expertise</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">20+</div>
+                <div class="stat-label">Artisans experts</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">1500m²</div>
+                <div class="stat-label">Atelier moderne</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Clients satisfaits</div>
+              </div>
+            </div>
+            
+            <p>Notre entreprise, toujours basée à Béjaïa, combine maintenant :</p>
+            
+            <ul class="values-list">
+              <li><strong>Savoir-faire artisanal :</strong> Techniques transmises de génération en génération</li>
+              <li><strong>Technologie moderne :</strong> Machines CNC, conception 3D, finitions avancées</li>
+              <li><strong>Écologie :</strong> Utilisation de bois certifiés et de produits éco-responsables</li>
+              <li><strong>Service complet :</strong> De la conception à l'installation, tout sous un même toit</li>
+            </ul>
+            
+            <div class="vision-box">
+              <h4>Notre Vision pour Demain</h4>
+              <p>"Continuer à innover tout en préservant notre âme artisanale. Développer notre formation 
+                interne pour transmettre notre savoir-faire. Élargir notre impact positif sur la communauté 
+                locale tout en restant fidèles à nos valeurs."</p>
+              <div class="vision-author">— Fayçal Mernache, Fondateur & Gérant</div>
+            </div>
+          </div>
+          
+          <div class="chapter-image">
+            <div class="image-frame">
+              <img src="mm.jpeg" 
+                   alt="Équipe Mernache Meubles aujourd'hui - Vision pour l'avenir" loading="lazy">
+              <div class="image-caption">Notre équipe actuelle d'artisans passionnés</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+
+      <!-- Section Valeurs -->
+      <section class="values-section reveal" data-reveal-delay="600">
+        <div class="section-header">
+          <h2>Nos Valeurs Fondatrices</h2>
+          <p class="section-subtitle">Ce qui guide chaque meuble que nous créons</p>
+        </div>
+        
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🎯</div>
+            <h3>Excellence</h3>
+            <p>Chaque détail compte. Nous ne livrons que le meilleur, toujours.</p>
+          </div>
+          
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Confiance</h3>
+            <p>Une relation transparente et durable avec chaque client.</p>
+          </div>
+          
+          <div class="value-card">
+            <div class="value-icon">🌱</div>
+            <h3>Durabilité</h3>
+            <p>Des meubles conçus pour durer, dans le respect de l'environnement.</p>
+          </div>
+          
+          <div class="value-card">
+            <div class="value-icon">❤️</div>
+            <h3>Passion</h3>
+            <p>L'amour du beau travail qui anime chaque artisan.</p>
+          </div>
+          
+          <div class="value-card">
+            <div class="value-icon">🏠</div>
+            <h3>Local</h3>
+            <p>Fiers de nos racines béjaouies et de notre impact local.</p>
+          </div>
+          
+          <div class="value-card">
+            <div class="value-icon">⚡</div>
+            <h3>Innovation</h3>
+            <p>Allier tradition et modernité pour toujours mieux servir.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Section CTA -->
+  <section class="history-cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Faire Partie de Notre Histoire</h2>
+        <p class="cta-text">Chaque nouveau projet écrit une nouvelle page de notre histoire. 
+          Confiez-nous votre vision et créons ensemble un meuble qui traversera le temps.</p>
+        
+        <div class="cta-buttons">
+          <a href="index.html#contact" class="cta cta-primary">
+            <i class="fas fa-handshake"></i> Devenir notre prochain client
+          </a>
+          <a href="realisations.html" class="cta cta-secondary">
+            <i class="fas fa-images"></i> Voir nos réalisations
+          </a>
+        </div>
+        
+        <div class="founder-signature">
+          <div class="signature-text">Fayçal Mernache</div>
+          <div class="signature-title">Fondateur & Gérant</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <div class="logo-box footer-logo">
+              <div>MM</div>
+            </div>
+            <div>
+              <div class="footer-title">MERNACHE MEUBLES</div>
+              <div class="small footer-subtitle">Depuis 2008 à Béjaïa</div>
+            </div>
+          </div>
+          <p class="footer-description">16 ans d'expertise en fabrication de meubles sur-mesure. 
+            Une histoire de passion, de savoir-faire et d'engagement envers chaque client.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/213770340102" aria-label="WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="small">Accueil</a></li>
+            <li><a href="realisations.html" class="small">Réalisations</a></li>
+            <li><a href="historique.html" class="small">Notre histoire</a></li>
+            <li><a href="index.html#services" class="small">Services</a></li>
+            <li><a href="index.html#process" class="small">Processus</a></li>
+            <li><a href="index.html#contact" class="small">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chiffres Clés</h4>
+          <ul class="footer-stats">
+            <li class="small">• Fondé en 2008</li>
+            <li class="small">• 16 ans d'expérience</li>
+            <li class="small">• 20+ artisans experts</li>
+            <li class="small">• 1500m² d'atelier</li>
+            <li class="small">• 500+ projets réalisés</li>
+            <li class="small">• 98% de satisfaction</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="small">Rue Krim Belkacem, Béjaïa, Algérie</div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div class="small">
+                <a href="tel:+21334170822">034 17 08 22</a><br>
+                <a href="tel:+213770340102">077 03 40 102</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-user"></i>
+              <div class="small"><strong>Gérant :</strong> Fayçal Mernache</div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div class="small"><strong>Horaires :</strong> Lun-Sam 8h-18h</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">© <span id="currentYear"></span> Mernache Meubles — 16 ans de savoir-faire.</div>
+        <div class="footer-links-bottom">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Conditions générales</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <a href="#top" class="back-to-top" aria-label="Retour en haut">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <script src="histo.js"></script>
+</body>
+</html>
